@@ -3,7 +3,7 @@
 ## Link nộp bài
 - Link trang web đã deploy: https://dogohue.netlify.app/home/trangchudogohue
 - Link thiết kế Stitch: https://stitch.google.com/projects/1618315804857488949
-- Link GitHub (nếu có): (điền link tại đây)
+- Link GitHub (nếu có): https://pvqviet1.github.io/Bai-tap-web-AI-FE/home/TrangChuDoGoHue.html
 
 ## Cấu trúc thư mục
 ```

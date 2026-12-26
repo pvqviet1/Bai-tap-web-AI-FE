@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cẩm nang đồ gỗ — Đồ Gỗ Huế</title>
+<meta name="description" content="Kinh nghiệm từ nghệ nhân mộc Huế: phân biệt gỗ thật giả, chọn kích thước Lỗ Ban và bảo quản đồ gỗ.">
+<link rel="icon" type="image/png" href="images/image_2.png">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+tailwind.config={theme:{extend:{
+colors:{'wood-amber':'#A66838','light-primary':'#5E2906','light-on-primary':'#FFFFFF','light-primary-container':'#7B3F1B','light-on-primary-container':'#FFEDE6','light-secondary':'#895022','light-secondary-container':'#F5DED3','light-on-secondary-container':'#542101','light-tertiary':'#003E4C','light-on-tertiary':'#FFFFFF','light-error':'#BA1A1A','light-surface':'#FAF7F2','light-surface-container-lowest':'#FFFFFF','light-surface-container-low':'#F4EFE6','light-surface-container':'#EDE6DA','light-on-surface':'#211A12','light-on-surface-variant':'#53433C','light-outline':'#86736B','light-outline-variant':'#D8C2B8','light-inverse-surface':'#372F26','light-inverse-on-surface':'#FAF7F2'},
+borderRadius:{sm:'4px',DEFAULT:'8px',lg:'12px',xl:'16px'},
+spacing:{'gutter-xs':'4px','gutter-sm':'8px','gutter-md':'16px','gutter-lg':'24px','gutter-xl':'32px','section-md':'64px','page-margin':'32px'},
+fontFamily:{display:['"Playfair Display"','serif'],headline:['"Playfair Display"','serif'],title:['Raleway','sans-serif'],body:['Raleway','sans-serif'],label:['Raleway','sans-serif'],mono:['"Red Hat Mono"','monospace']},
+fontSize:{'display-lg':['52px',{lineHeight:'60px',fontWeight:'700'}],'display-lg-mobile':['32px',{lineHeight:'40px',fontWeight:'700'}],'headline-lg':['36px',{lineHeight:'44px',fontWeight:'600'}],'headline-lg-mobile':['28px',{lineHeight:'36px',fontWeight:'600'}],'headline-md':['28px',{lineHeight:'36px',fontWeight:'600'}],'headline-sm':['22px',{lineHeight:'30px',fontWeight:'600'}],'title-lg':['20px',{lineHeight:'28px',fontWeight:'600'}],'title-md':['16px',{lineHeight:'24px',fontWeight:'600'}],'body-lg':['16px',{lineHeight:'26px'}],'body-md':['14px',{lineHeight:'22px'}],'label-lg':['14px',{lineHeight:'20px',fontWeight:'600'}],'label-sm':['12px',{lineHeight:'16px',fontWeight:'600'}],'mono-sm':['13px',{lineHeight:'18px',fontWeight:'500'}]}
+}}};
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Raleway:wght@400;500;600;700&family=Red+Hat+Mono:wght@500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+<style>
+.material-symbols-outlined{display:inline-block;width:1em;height:1em;line-height:1!important;overflow:hidden;white-space:nowrap;vertical-align:middle}
+[hidden]{display:none!important}
+.nav a{font:600 14px/20px Raleway,sans-serif;color:#fff;padding:6px 8px;border-bottom:2px solid transparent;text-shadow:0 1px 2px rgba(0,0,0,.3)}
+.nav a:hover{color:#F5DED3;border-color:#F5DED3}
+.nav a[aria-current]{color:#F5DED3;border-color:#F5DED3;background:rgba(55,47,38,.5);border-radius:4px}
+.mnav a{display:block;padding:10px 16px;color:#fff;font:600 14px Raleway,sans-serif;border-radius:4px}
+.mnav a[aria-current]{background:rgba(94,41,6,.8);color:#F5DED3;border-left:2px solid #F5DED3}
+</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+<div class="min-h-screen flex flex-col">
+
+<header class="sticky top-0 z-30 bg-light-primary text-light-on-primary border-b-2 border-wood-amber shadow-sm overflow-hidden">
+  <img src="images/image_1.png" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover" onerror="this.remove()">
+  <div class="absolute inset-0 bg-light-inverse-surface/55"></div>
+  <div class="relative z-10 max-w-7xl mx-auto px-gutter-md lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+    <a href="../home/TrangChuDoGoHue.html" class="flex items-center gap-gutter-sm shrink-0">
+      <div class="p-1 rounded bg-white"><img src="images/image_2.png" alt="Logo Đồ Gỗ Huế" class="h-10 w-auto" onerror="this.style.display='none'"></div>
+      <div class="flex flex-col"><span class="font-headline text-title-md leading-tight">Đồ Gỗ Huế</span><span class="font-label text-label-sm text-light-secondary-container">Tinh hoa gỗ Việt</span></div>
+    </a>
+    <nav id="nav" class="nav hidden md:flex items-center gap-gutter-xl" aria-label="Điều hướng chính"><a href="../home/TrangChuDoGoHue.html" >Trang chủ</a><a href="../products/SanPhamDoGoHue.html" >Sản phẩm</a><a href="../about/GioiThieuDoGoHue.html" >Giới thiệu</a><a href="../projects/CongTrinhDoGoHue.html" >Công trình</a><a href="../blog/CamNangDoGoHue.html" aria-current="page">Cẩm nang</a></nav>
+    <div class="flex items-center gap-gutter-md">
+      <a href="tel:0914568789" class="hidden lg:inline-flex items-center gap-1 font-label text-label-lg tabular-nums"><span class="material-symbols-outlined text-light-secondary-container">call</span>0914 568 789</a>
+      <a href="../about/GioiThieuDoGoHue.html#tu-van" class="hidden sm:inline-flex px-gutter-lg py-2.5 rounded bg-light-surface text-light-primary font-label text-label-lg hover:bg-light-surface-container-low">Nhận tư vấn</a>
+      <button id="mbtn" type="button" aria-label="Mở menu" aria-expanded="false" class="md:hidden p-2 rounded bg-light-inverse-surface/60 border border-light-secondary-container/40"><span id="micon" class="material-symbols-outlined text-headline-sm">menu</span></button>
+    </div>
+  </div>
+  <nav id="mnav" hidden class="mnav md:hidden relative z-10 bg-light-inverse-surface/95 border-t border-wood-amber p-gutter-md flex flex-col gap-1" aria-label="Điều hướng di động"><a href="../home/TrangChuDoGoHue.html" >Trang chủ</a><a href="../products/SanPhamDoGoHue.html" >Sản phẩm</a><a href="../about/GioiThieuDoGoHue.html" >Giới thiệu</a><a href="../projects/CongTrinhDoGoHue.html" >Công trình</a><a href="../blog/CamNangDoGoHue.html" aria-current="page">Cẩm nang</a></nav>
+</header>
+
+<main id="app" class="flex-1"><section class="py-section-md bg-light-surface "><div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl"><div class="flex flex-col gap-1 max-w-2xl"><span class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Kiến thức & Cẩm nang đồ gỗ</span><h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-balance">Chia sẻ kinh nghiệm từ nghệ nhân mộc Huế</h1><p class="text-body-md text-light-on-surface-variant">Hướng dẫn thực tế giúp bạn nhận biết chất gỗ tự nhiên, chọn kích thước chuẩn phong thủy và bảo quản nội thất gỗ bền đẹp theo thời gian.</p></div><div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg"><article class="flex flex-col h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden"><div class="aspect-[16/9] bg-light-surface-container"><img src="images/image_3.png" alt="Cách phân biệt gỗ thật – giả và các dòng gỗ quý" class="w-full h-full object-cover" onerror="this.style.visibility='hidden'"></div><div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1"><div class="flex flex-col gap-1"><span class="font-label text-label-sm text-light-secondary">Nhận biết chất liệu</span><h2 class="font-headline text-headline-sm">Cách phân biệt gỗ thật – giả và các dòng gỗ quý</h2><p class="text-body-md text-light-on-surface-variant">Hướng dẫn kiểm tra tom gỗ, độ nặng, mùi hương đặc trưng của gỗ gõ đỏ, hương đá và cách nhận diện gỗ ép phủ veneer.</p></div><button type="button" data-post="bai-1" class="self-start inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">Đọc hướng dẫn<span class="material-symbols-outlined text-title-md">arrow_forward</span></button></div></article><article class="flex flex-col h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden"><div class="aspect-[16/9] bg-light-surface-container"><img src="images/image_4.png" alt="Kinh nghiệm chọn kích thước bàn ghế, giường tủ hợp phong thủy" class="w-full h-full object-cover" onerror="this.style.visibility='hidden'"></div><div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1"><div class="flex flex-col gap-1"><span class="font-label text-label-sm text-light-secondary">Phong thủy & Không gian</span><h2 class="font-headline text-headline-sm">Kinh nghiệm chọn kích thước bàn ghế, giường tủ hợp phong thủy</h2><p class="text-body-md text-light-on-surface-variant">Bảng tra nhanh kích thước Lỗ Ban cho án gian thờ, giường ngủ và khoảng thông thủy lối đi cho phòng khách 18–30m².</p></div><button type="button" data-post="bai-2" class="self-start inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">Đọc hướng dẫn<span class="material-symbols-outlined text-title-md">arrow_forward</span></button></div></article><article class="flex flex-col h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden"><div class="aspect-[16/9] bg-light-surface-container"><img src="images/image_5.png" alt="Mẹo vệ sinh, bảo quản đồ gỗ tránh mối mọt và nứt nẻ" class="w-full h-full object-cover" onerror="this.style.visibility='hidden'"></div><div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1"><div class="flex flex-col gap-1"><span class="font-label text-label-sm text-light-secondary">Bảo quản đồ gỗ</span><h2 class="font-headline text-headline-sm">Mẹo vệ sinh, bảo quản đồ gỗ tránh mối mọt và nứt nẻ</h2><p class="text-body-md text-light-on-surface-variant">Cách xử lý độ ẩm mùa nồm, tránh nắng gắt trực tiếp và lịch lau dầu dưỡng định kỳ giúp bề mặt gỗ càng dùng càng bóng.</p></div><button type="button" data-post="bai-3" class="self-start inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline">Đọc hướng dẫn<span class="material-symbols-outlined text-title-md">arrow_forward</span></button></div></article></div></div></section><section class="py-section-md bg-light-surface-container-low border-t border-light-outline-variant"><div class="max-w-4xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl"><article id="bai-1" class="p-gutter-xl rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md scroll-mt-24"><span class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Nhận biết chất liệu • Bài 1</span><h2 class="font-headline text-headline-md">Cách phân biệt gỗ Gõ Đỏ, Hương Đá và Óc Chó tự nhiên</h2><ul class="flex flex-col gap-2 text-body-md text-light-on-surface-variant list-disc pl-5"><li><strong class="text-light-on-surface">Gỗ Gõ Đỏ:</strong> Tông vàng đỏ ấm, vân núi lớn xen kẽ vân đen (vân da hổ), thớ gỗ mịn và rất nặng tay, ít cong vênh khi gặp thời tiết nắng nóng miền Trung.</li><li><strong class="text-light-on-surface">Gỗ Hương Đá:</strong> Màu hồng nâu tự nhiên, đường vân mảnh dày uốn lượn như vân đá, có mùi thơm dịu nhẹ đặc trưng khi cắt mộc.</li><li><strong class="text-light-on-surface">Gỗ Óc Chó Bắc Mỹ:</strong> Tâm gỗ màu nâu socola sang trọng, vân cuộn xoáy nghệ thuật, phù hợp nội thất hiện đại kết hợp lau dầu thực vật.</li></ul></article><article id="bai-2" class="p-gutter-xl rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md scroll-mt-24"><span class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Phong thủy & Không gian • Bài 2</span><h2 class="font-headline text-headline-md">Kinh nghiệm chọn kích thước bàn ghế, giường tủ hợp phong thủy</h2><ul class="flex flex-col gap-2 text-body-md text-light-on-surface-variant list-disc pl-5"><li><strong class="text-light-on-surface">Án gian thờ chuẩn Lỗ Ban:</strong> Ngang 175 cm hoặc 197 cm (cung Tiến Bảo / Tài Lộc), sâu 87–97 cm, cao 127 cm.</li><li><strong class="text-light-on-surface">Phòng khách 18–25m²:</strong> Nên chọn bộ bàn ghế tay 10 hoặc tay 12 (6 món), chừa lối đi tối thiểu 80 cm quanh bàn trà.</li><li><strong class="text-light-on-surface">Giường ngủ:</strong> Kích thước lọt lòng phổ biến 160x200 cm hoặc 180x200 cm, đầu giường kê tựa tường vững chãi, tránh đối diện trực tiếp cửa phòng.</li></ul></article><article id="bai-3" class="p-gutter-xl rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md scroll-mt-24"><span class="font-label text-label-sm uppercase tracking-wider text-light-secondary">Bảo quản đồ gỗ • Bài 3</span><h2 class="font-headline text-headline-md">Mẹo vệ sinh, bảo quản đồ gỗ tránh mối mọt và nứt nẻ</h2><ul class="flex flex-col gap-2 text-body-md text-light-on-surface-variant list-disc pl-5"><li><strong class="text-light-on-surface">Lau chùi đúng cách:</strong> Chỉ dùng khăn cotton ẩm vắt thật khô, tránh dùng hóa chất tẩy rửa mạnh làm bạc màu sơn PU hoặc dầu dưỡng.</li><li><strong class="text-light-on-surface">Tránh nắng gắt & ẩm sát tường:</strong> Đặt đồ gỗ cách tường 2–3 cm vào mùa mưa nồm Huế và dùng rèm che nếu cửa kính hướng Tây chiếu trực tiếp.</li><li><strong class="text-light-on-surface">Bảo dưỡng định kỳ:</strong> Sau 12–18 tháng có thể lau thêm một lớp dầu dưỡng hoặc sáp ong tự nhiên để bề mặt gỗ luôn bóng sâu.</li></ul></article></div></section></main>
+
+<footer class="bg-light-inverse-surface text-light-inverse-on-surface pt-section-md pb-gutter-xl">
+  <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-light-outline">
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm"><div class="p-1.5 rounded bg-white"><img src="images/image_2.png" alt="Logo" class="h-10 w-auto" onerror="this.style.display='none'"></div><span class="font-headline text-title-lg">Đồ Gỗ Huế</span></div>
+        <p class="text-body-md opacity-90">Chuyên sản xuất đồ gỗ tự nhiên trực tiếp tại xưởng gốc cố đô Huế, gìn giữ tinh hoa nghề mộc truyền thống.</p>
+        <p class="font-mono text-mono-sm opacity-80">MST: 3301684920</p>
+      </div>
+      <div class="flex flex-col gap-gutter-md">
+        <h3 class="font-title text-title-md">Thông tin liên hệ</h3>
+        <ul class="flex flex-col gap-gutter-sm text-body-md opacity-90">
+          <li class="flex gap-2"><span class="material-symbols-outlined">location_on</span>Lô 14 Cụm Làng nghề Thủy Biều, TP. Huế</li>
+          <li class="flex gap-2"><span class="material-symbols-outlined">call</span><a href="tel:0914568789" class="hover:underline">0914 568 789</a></li>
+          <li class="flex gap-2"><span class="material-symbols-outlined">mail</span><a href="mailto:lienhe@dogohue.vn" class="hover:underline">lienhe@dogohue.vn</a></li>
+          <li class="flex gap-2"><span class="material-symbols-outlined">schedule</span>7h30 – 20h00 hàng ngày</li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-md">
+        <h3 class="font-title text-title-md">Chính sách &amp; Hỗ trợ</h3>
+        <ul class="flex flex-col gap-gutter-sm text-body-md opacity-90">
+          <li><a href="../about/GioiThieuDoGoHue.html" class="hover:underline">Chính sách bảo hành 5–10 năm</a></li>
+          <li><a href="../about/GioiThieuDoGoHue.html" class="hover:underline">Vận chuyển &amp; lắp đặt tận nơi</a></li>
+          <li><a href="../about/GioiThieuDoGoHue.html#tu-van" class="hover:underline">Hướng dẫn đặt đóng theo yêu cầu</a></li>
+          <li><a href="../about/GioiThieuDoGoHue.html" class="hover:underline">Chính sách thanh toán &amp; đổi trả</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-md">
+        <h3 class="font-title text-title-md">Kết nối &amp; Bản đồ</h3>
+        <div class="flex flex-wrap gap-gutter-sm font-label text-label-sm">
+          <a href="https://www.facebook.com/" class="px-2 py-1 rounded-sm border border-light-outline hover:bg-light-primary">Facebook</a>
+          <a href="https://zalo.me/0914568789" target="_blank" rel="noopener" class="px-2 py-1 rounded-sm border border-light-outline hover:bg-light-primary">Zalo</a>
+          <a href="https://www.tiktok.com/" class="px-2 py-1 rounded-sm border border-light-outline hover:bg-light-primary">TikTok</a>
+          <a href="https://www.youtube.com/" class="px-2 py-1 rounded-sm border border-light-outline hover:bg-light-primary">YouTube</a>
+        </div>
+        <div class="p-gutter-md rounded border border-light-outline flex flex-col gap-2 text-body-md">
+          <span class="opacity-90">Showroom &amp; Xưởng Thủy Biều, TP. Huế</span>
+          <a href="../about/GioiThieuDoGoHue.html" class="inline-flex items-center gap-1 font-label text-label-lg hover:underline"><span class="material-symbols-outlined">map</span>Xem chỉ đường đến xưởng</a>
+        </div>
+      </div>
+    </div>
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-2 text-body-md opacity-80"><p>© 2026 Đồ Gỗ Huế. All rights reserved.</p><p class="font-label text-label-sm">Chế tác thủ công tại cố đô Huế</p></div>
+  </div>
+</footer>
+</div>
+
+<div class="fixed bottom-gutter-lg right-gutter-md z-40 flex flex-col items-end gap-gutter-sm font-label text-label-sm">
+  <a href="https://zalo.me/0914568789" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-gutter-md py-2.5 rounded-full bg-light-tertiary text-light-on-tertiary shadow-md"><span class="material-symbols-outlined">chat</span>Chat Zalo</a>
+  <a href="tel:0914568789" class="inline-flex items-center gap-1 px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary shadow-md"><span class="material-symbols-outlined">call</span>Gọi ngay</a>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+document.querySelectorAll('[data-post]').forEach(b=>b.onclick=()=>$(b.dataset.post).scrollIntoView({behavior:'smooth'}));
+$('mbtn').onclick=()=>{const m=$('mnav'),open=m.hidden;m.hidden=!open;$('mbtn').setAttribute('aria-expanded',open);$('micon').textContent=open?'close':'menu'};
+</script>
+</body>
+</html>
